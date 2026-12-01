@@ -6,7 +6,6 @@ use Rector\Config\RectorConfig;
 use Rector\Set\ValueObject\LevelSetList;
 use Rector\Php83\Rector\ClassConst\AddTypeToConstRector;
 use Rector\Php71\Rector\TryCatch\MultiExceptionCatchRector;
-use Rector\Php83\Rector\ClassMethod\AddOverrideAttributeToOverriddenMethodsRector;
 
 /**
  * Floor guard only: pin to the PHP 8.3 set so no newer-only syntax slips below
@@ -22,8 +21,6 @@ return RectorConfig::configure()
     ])
     ->withSkip([
         __DIR__ . '/tests/Fixtures',
-        // PHP 8.3-only cosmetic noise / churn we don't want:
-        AddOverrideAttributeToOverriddenMethodsRector::class,
         // Keeps the explicit `const X = [...]` form (typed `const array` trips the
         // PSR-12 sniff's tokenizer on this toolchain).
         AddTypeToConstRector::class,

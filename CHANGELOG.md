@@ -8,6 +8,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ### Fixed
 
+- **The Code Quality job could not run Rector at all.** `rector.php` skipped
+  `AddOverrideAttributeToOverriddenMethodsRector`, a rule Rector 2.9 deleted, and Rector validates
+  every `skip()` entry and exits 1 on one naming no existing class -- before inspecting a file, which
+  is why the failure named no rule. Removing the entry unskips nothing: the rule no longer ships.
+  Verified against the 2.9.2 CI resolves, in both directions.
+
 - **`ConsoleChannel` sent error-level lines to stdout when handed a command's output.**
   `Illuminate\Console\Command::run()` wraps the terminal output in an `OutputStyle`, which is not a
   `ConsoleOutputInterface`, so the `instanceof` check never found the error stream. The channel now

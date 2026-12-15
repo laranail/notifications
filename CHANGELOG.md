@@ -14,6 +14,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ### Fixed
 
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
 - **The Code Quality job could not run Rector at all.** `rector.php` skipped
   `AddOverrideAttributeToOverriddenMethodsRector`, a rule Rector 2.9 deleted, and Rector validates
   every `skip()` entry and exits 1 on one naming no existing class -- before inspecting a file, which

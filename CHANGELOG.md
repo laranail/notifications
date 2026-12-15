@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Changed -- `laravel/framework` floor raised to 13.46
+
+- `laravel/framework` now requires `^13.46`. Releases from 13.0.0 to 13.45.x are named by security
+  advisories published on 2026-11-17, 2026-11-24, 2026-12-02 and 2026-12-09, and Composer's security
+  blocking refuses them, so no installation could resolve to them anyway; the constraint now says so.
+
 ### Fixed
 
 - **The Code Quality job could not run Rector at all.** `rector.php` skipped

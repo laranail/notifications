@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-15
+
 ### Changed -- `laravel/framework` floor raised to 13.46
 
 - `laravel/framework` now requires `^13.46`. Releases from 13.0.0 to 13.45.x are named by security
@@ -75,4 +77,5 @@ Initial public release.
 - `NotificationResult` value object with success / partial-success introspection.
 - Auto-discovered `NotificationsServiceProvider` and a publishable `config/notifications.php`.
 
-[Unreleased]: https://github.com/laranail/notifications/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/laranail/notifications/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/laranail/notifications/compare/v0.1.0...v0.1.1

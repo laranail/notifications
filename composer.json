@@ -47,7 +47,7 @@
         "illuminate/mail": "^13.0",
         "illuminate/queue": "^13.0",
         "illuminate/support": "^13.0",
-        "laravel/framework": "^13.0",
+        "laravel/framework": "^13.46",
         "psr/log": "^3.0"
     },
     "require-dev": {
